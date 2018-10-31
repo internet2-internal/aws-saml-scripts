@@ -4,7 +4,7 @@
 
 # call to create the saml provider in the AWS accounts
 aws iam create-saml-provider --saml-metadata-document file://idp.xml --name $1
-if [ $? -ne -1 ]
+if [ $? -ne 0 ]
   then
     echo "creation failed, read the readme and make sure you have an IAM role to perform this action"
     exit 1
