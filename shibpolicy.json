@@ -5,7 +5,7 @@
       "Effect": "Allow",
       "Action": "sts:AssumeRoleWithSAML",
       "Principal": {
-        "Federated": "arn:aws:iam::123456789012:saml-provider/login.at.internet2.edu"
+        "Federated": "arn:aws:iam::135656781587:saml-provider/SATOSA"
       },
       "Condition": {
         "StringEquals": {
