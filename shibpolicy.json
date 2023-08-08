@@ -3,7 +3,8 @@
   "Statement": [
     {
       "Effect": "Allow",
-      "Action": "sts:AssumeRoleWithSAML",
+      "Action": [ "sts:AssumeRoleWithSAML",
+                 "sts:SetSourceIdentity" ]
       "Principal": {
         "Federated": "arn:aws:iam::135656781587:saml-provider/SATOSA"
       },
