@@ -8,7 +8,7 @@
                 "sts:TagSession"
             ],
       "Principal": {
-        "Federated": "arn:aws:iam::135656781587:saml-provider/SATOSA"
+        "Federated": "arn:aws:iam::XXXXXXXXXXXX:saml-provider/SATOSA"
       },
       "Condition": {
         "StringEquals": {
